@@ -29,7 +29,7 @@ public class Libro {
 	}
 	
 	public String toString() {
-		return titulo+"#"+autor;
+		return anioPublicacion+"#"+titulo+"#"+autor;
 	}
 
 }

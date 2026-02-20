@@ -26,10 +26,10 @@ public class Persistencia {
 			String[] listaLibros=libros.split("\n");
 			for(int i=0;i<listaLibros.length;i++) {
 				String[] unLibro=listaLibros[i].split("#");
-				String titulo=unLibro[0];
+				String anio=unLibro[0];
 				String autor=unLibro[1];
-				String anio=unLibro[2];
-				int anioEntero=Integer.parseInt(anio.substring(0, 3));
+				String titulo=unLibro[2];
+				int anioEntero=Integer.parseInt(anio);
 				b.add(new Libro(titulo,autor,anioEntero));
 			}
 			} catch (IOException e) {

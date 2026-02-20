@@ -27,6 +27,7 @@ public class Biblioteca {
 	public ArrayList<Libro> getLibrosPorAutor(String autor){
 		ArrayList<Libro> resultadoConsulta=new ArrayList<Libro>();
 		for(int i=0;i<libros.size();i++) {
+			System.err.println(libros.get(i).getAutor()+"--"+autor);
 			if(libros.get(i).getAutor().equals(autor))
 				resultadoConsulta.add(libros.get(i));
 		}
