@@ -20,6 +20,19 @@ public class Biblioteca {
 		return libros.size();
 	}
 	
+	public String mostrarBiblioteca() {
+		return toString();
+	}
+	
+	public ArrayList<Libro> getLibrosPorAutor(String autor){
+		ArrayList<Libro> resultadoConsulta=new ArrayList<Libro>();
+		for(int i=0;i<libros.size();i++) {
+			if(libros.get(i).getAutor().equals(autor))
+				resultadoConsulta.add(libros.get(i));
+		}
+		return resultadoConsulta;
+	}
+	
 	public String toString() {
 		String resultado="";
 		for(int i=0;i<libros.size();i++) {

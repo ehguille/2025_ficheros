@@ -5,10 +5,10 @@ import java.nio.file.StandardOpenOption;
 
 public class Persistencia {
 	
-	Path ruta;
+	private Path ruta;
 	
-	public Persistencia(String ruta) {
-		this.ruta=Path.of(ruta);
+	public Persistencia(String nombreFichero) {
+		this.ruta=Path.of(nombreFichero);
 	}
 	
 	public void guardar(Biblioteca b) {
@@ -26,7 +26,11 @@ public class Persistencia {
 			String[] listaLibros=libros.split("\n");
 			for(int i=0;i<listaLibros.length;i++) {
 				String[] unLibro=listaLibros[i].split("#");
-				b.add(new Libro(unLibro[0],unLibro[1]));
+				String titulo=unLibro[0];
+				String autor=unLibro[1];
+				String anio=unLibro[2];
+				int anioEntero=Integer.parseInt(anio.substring(0, 3));
+				b.add(new Libro(titulo,autor,anioEntero));
 			}
 			} catch (IOException e) {
 					e.printStackTrace();

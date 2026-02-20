@@ -10,6 +10,8 @@ public class Aplicacion {
 		System.out.println("Listado de libros:");
 		System.out.println(b);
 		System.out.println("Total de libros: "+b.getNumeroLibros());
+		System.out.println("Total de libros de García Márquez:");
+		System.out.println(b.getLibrosPorAutor("Gabriel García Márquez"));
 	}
 	
 	public static void main(String[] args) {
